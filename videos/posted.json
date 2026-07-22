@@ -50,9 +50,9 @@
   "Ep 15": {
     "youtube": {
       "posted_at": null,
-      "publish_at": "2026-06-24T19:21:39Z",
-      "status": "posted",
-      "url": "https://www.youtube.com/watch?v=9EfzD3xFIhI"
+      "publish_at": "2026-07-23T13:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.youtube.com/watch?v=CNgxzI5835c"
     }
   },
   "Ep 16": {
@@ -75,7 +75,7 @@
     "youtube": {
       "posted_at": null,
       "publish_at": "2026-07-12T13:00:00Z",
-      "status": "scheduled",
+      "status": "posted",
       "url": "https://www.youtube.com/watch?v=lBKOiEV3oGc"
     }
   },
@@ -104,9 +104,9 @@
   "Ep 21": {
     "youtube": {
       "posted_at": null,
-      "publish_at": "2026-06-27T16:00:14Z",
-      "status": "posted",
-      "url": "https://www.youtube.com/watch?v=UUBbF4sj2lM"
+      "publish_at": "2026-07-24T13:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.youtube.com/watch?v=kurRx-LuWAc"
     }
   },
   "Ep 22": {
@@ -136,9 +136,9 @@
   "Ep 25": {
     "youtube": {
       "posted_at": null,
-      "publish_at": "2026-07-13T16:00:00Z",
+      "publish_at": "2026-07-25T13:00:00Z",
       "status": "scheduled",
-      "url": "https://www.youtube.com/watch?v=N4eCKNsGWQk"
+      "url": "https://www.youtube.com/watch?v=vDJcVg93vTc"
     }
   },
   "Ep 26": {
@@ -190,16 +190,16 @@
   "Ep 30": {
     "youtube": {
       "posted_at": null,
-      "publish_at": "2026-07-04T19:00:00Z",
+      "publish_at": "2026-07-26T13:00:00Z",
       "status": "scheduled",
-      "url": "https://www.youtube.com/watch?v=HNi4_Hbs-Ys"
+      "url": "https://www.youtube.com/watch?v=dB2TQnIpvbo"
     }
   },
   "Ep 31": {
     "youtube": {
       "posted_at": null,
       "publish_at": "2026-07-05T13:00:00Z",
-      "status": "scheduled",
+      "status": "posted",
       "url": "https://www.youtube.com/watch?v=jOAUqTo263I"
     }
   },
@@ -207,31 +207,31 @@
     "youtube": {
       "posted_at": null,
       "publish_at": "2026-07-06T16:00:00Z",
-      "status": "scheduled",
+      "status": "posted",
       "url": "https://www.youtube.com/watch?v=ejSaD_jRWmc"
     }
   },
   "Ep 33": {
     "youtube": {
       "posted_at": null,
-      "publish_at": "2026-07-07T19:00:00Z",
+      "publish_at": "2026-07-27T13:00:00Z",
       "status": "scheduled",
-      "url": "https://www.youtube.com/watch?v=qnHmOoEQO38"
+      "url": "https://www.youtube.com/watch?v=JXCRm22g-zg"
     }
   },
   "Ep 34": {
     "youtube": {
       "posted_at": null,
-      "publish_at": "2026-07-08T17:00:00Z",
+      "publish_at": "2026-07-28T13:00:00Z",
       "status": "scheduled",
-      "url": "https://www.youtube.com/watch?v=iFoZokD3izk"
+      "url": "https://www.youtube.com/watch?v=kkvZKCmzTnU"
     }
   },
   "Ep 35": {
     "youtube": {
       "posted_at": null,
       "publish_at": "2026-07-09T13:00:00Z",
-      "status": "scheduled",
+      "status": "posted",
       "url": "https://www.youtube.com/watch?v=q2FMudojPp0"
     }
   },
@@ -239,23 +239,23 @@
     "youtube": {
       "posted_at": null,
       "publish_at": "2026-07-10T16:00:00Z",
-      "status": "scheduled",
+      "status": "posted",
       "url": "https://www.youtube.com/watch?v=S3iaX_ur3YM"
     }
   },
   "Ep 37": {
     "youtube": {
       "posted_at": null,
-      "publish_at": "2026-07-11T19:00:00Z",
+      "publish_at": "2026-07-29T13:00:00Z",
       "status": "scheduled",
-      "url": "https://www.youtube.com/watch?v=pjZIeTj6J3M"
+      "url": "https://www.youtube.com/watch?v=Dx_KZJft8so"
     }
   },
   "Ep 38": {
     "youtube": {
       "posted_at": null,
       "publish_at": "2026-07-14T19:00:00Z",
-      "status": "scheduled",
+      "status": "posted",
       "url": "https://www.youtube.com/watch?v=1h-48GITJuU"
     }
   },
